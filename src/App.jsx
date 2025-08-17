@@ -3,7 +3,7 @@ function App(){
   return(
     <div>
       <h1 className="font-semibold text-3xl">Hello world!</h1>
-      <Button/>
+      <Button text="Primary"/>
     </div>
   );
 }
